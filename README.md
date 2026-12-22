@@ -5,6 +5,15 @@ An Augmented Reality (AR) application developed with Unity for exploring and vis
 The project uses **Unity** and **Vuforia Engine** to provide an AR-based interactive visualization of human organs and anatomical structures.
 
 ---
+## 🧭 About This Repository
+
+This is my published copy of the project. I set up the full Unity **6000.5.7f1** project, recovered **444 MB of 3D anatomical models** (brain, heart, lungs, skeleton, skull) from a broken Git LFS state, verified the scenes and AR flow run end-to-end, and maintain this repo as a working, runnable reference.
+
+**The app:** point the camera at the Vuforia image targets and 3D organs appear in your space — grab, zoom, and auto-rotate each model for interactive inspection.
+
+**Original project & credit:** the scenes, scripts, and 3D assets are from [pravin-asp/Anatomy_of_Human_Body_using_AR](https://github.com/pravin-asp/Anatomy_of_Human_Body_using_AR) (mirrored at [Jibran3134/Anatomy_of_Human_Body_using_AR](https://github.com/Jibran3134/Anatomy_of_Human_Body_using_AR)) — a Unity + Blender AR prototype. Full credit to the original authors; this repo restores the missing LFS objects and keeps a maintained, working copy.
+
+---
 ## Demo Video
 
 https://github.com/user-attachments/assets/1ecee3a9-6c0b-4d40-9202-30c6928e7473
@@ -42,7 +51,7 @@ git lfs install
 Open PowerShell, Command Prompt, or Git Bash and run:
 
 ```bash
-git clone https://github.com/Jibran3134/Anatomy_of_Human_Body_using_AR.git
+git clone https://github.com/iauh23/Anatomy_of_Human_Body_using_AR.git
 ```
 
 Then enter the project directory:
@@ -380,7 +389,7 @@ along with the repository configuration files.
 If you want to recreate the project from scratch:
 
 ```bash
-git clone https://github.com/Jibran3134/Anatomy_of_Human_Body_using_AR.git
+git clone https://github.com/iauh23/Anatomy_of_Human_Body_using_AR.git
 cd Anatomy_of_Human_Body_using_AR
 git lfs install
 git lfs pull
@@ -401,7 +410,7 @@ Unity will automatically regenerate its local cache and temporary folders.
 For someone who already has Git, Git LFS, Unity Hub, and the correct Unity Editor installed:
 
 ```bash
-git clone https://github.com/Jibran3134/Anatomy_of_Human_Body_using_AR.git
+git clone https://github.com/iauh23/Anatomy_of_Human_Body_using_AR.git
 cd Anatomy_of_Human_Body_using_AR
 git lfs install
 git lfs pull
@@ -418,7 +427,7 @@ Wait for Unity to finish importing the project, open the required scene, and run
 ## 👨‍💻 Repository
 
 **GitHub:**
-https://github.com/Jibran3134/Anatomy_of_Human_Body_using_AR
+https://github.com/iauh23/Anatomy_of_Human_Body_using_AR
 
 ---
 
